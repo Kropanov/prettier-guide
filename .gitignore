@@ -1,0 +1,23 @@
+# Dependency directories
+node_modules/
+.pnp/
+.pnp.js
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# IDEs
+.idea/
+.vscode/
+
+# OS-specific
+.DS_Store
+*.swo
+*.swp
+*~

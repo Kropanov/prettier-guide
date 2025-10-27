@@ -1,0 +1,11 @@
+# Ignore artifacts:
+build
+coverage
+
+# Ignore dependencies:
+node_modules
+
+# Ignore lock files:
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
